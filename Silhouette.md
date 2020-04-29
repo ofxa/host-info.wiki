@@ -78,11 +78,11 @@ General, Filter, Generator. Filter and General are treated the same.
 
 No.
 
-* Do you support the OpenGL Render suite?
+## Do you support the OpenGL Render suite?
 
 No.
 
-* Do you render more than one frame at a time in the same process?
+## Do you render more than one frame at a time in the same process?
 
 Yes.
 
