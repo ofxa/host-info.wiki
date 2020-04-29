@@ -43,6 +43,10 @@ etc... fill all these in.
 
 * Do you support kOfxImageEffectInstancePropSequentialRender?
 
-* Do you support the GPU suite?
+* Do you support the OpenGL Render suite?
 
 * Do you render more than one frame at a time in the same process?
+
+## Further host-specific information
+
+Add information here about host-specific suites, any other idiosyncrasies etc
