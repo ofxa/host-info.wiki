@@ -42,11 +42,11 @@ Yes.
 
 No.
 
-* What exact string(s) do you return for kOfxPropName?
+## What exact string(s) do you return for kOfxPropName?
 
 com.silhouettefx.silhouette
 
-* Do you support categories for plug-in names?
+## Do you support categories for plug-in names?
 
 Yes.
 
@@ -88,4 +88,18 @@ Yes.
 
 # Further host-specific information
 
-Add information here about host-specific suites, any other idiosyncrasies etc
+## Extensions
+
+Silhouette supports several extensions to OFX, part of the spec and otherwise.
+
+* kOfxImageClipPropDisplayTimeOffset
+* OfxSetHost
+* kOfxParamTypeMatrix4D
+* kOfxParamDoubleTypeDuration
+* kBorisFxOCIOConfig
+* kBorisFxOCIOColourspace
+* kBorisFxOCIODisplay
+* kBorisFxOCIODisplayView
+* kBorisFxOCIODisplayColourspace
+* OfxSilhouetteSuiteV1
+
