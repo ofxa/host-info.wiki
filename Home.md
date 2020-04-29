@@ -5,5 +5,6 @@ There's a [template page](https://github.com/ofxa/host-info/wiki/Template-Host-I
 
 # Hosts:
 * [Baselight](https://github.com/ofxa/host-info/wiki/Baselight)
+* [Silhouette](https://github.com/ofxa/host-info/wiki/Silhouette)
 * [Dummy Host 1](https://github.com/ofxa/host-info/wiki/dummy-host-1)
 * [Dummy Host 2](https://github.com/ofxa/host-info/wiki/dummy-host-2)
