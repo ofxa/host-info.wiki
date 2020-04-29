@@ -1,0 +1,88 @@
+# Host Info for Silhouette from Boris FX
+
+* What version of the OFX standard do you support?
+
+1.4
+* What pixel types do you support?
+
+8, half float, and float
+
+* RGB, RGBA, A-only?
+
+RGBA only
+
+* Do you support RoI/RoD?
+
+Yes
+
+* Are you premult or non-premult or both?
+
+Both, but non-premult/straight is preferred.
+
+* Is your viewer premult? (I.e. can you see zero-alpha pixels when you load such a clip)
+
+Viewer is straight by default but can be set to premul with a hotkey.
+
+* Do you return Opaque for frames that are actually opaque (alpha=1 everywhere)? 
+
+Yes
+
+* Can your host access frames at other times? Are there restrictions?
+
+Yes. None.
+
+* Can your host access param data at other times?
+
+Yes.
+
+* Do Point2D params get on-screen manipulators?
+
+No.
+
+* What exact string(s) do you return for kOfxPropName?
+
+com.silhouettefx.silhouette
+
+* Do you support categories for plug-in names?
+
+Yes.
+
+* Can plug-ins set param values?
+
+Yes.
+
+* Can plug-ins get length of input & output clips?
+
+Yes.
+
+* Is param layout columnar or grid?
+
+Columnar.
+
+* Do you support fields?
+
+No.
+
+* Are there separate slider limits vs. hard limits for params?
+
+Yes.
+
+* What contexts do you support? Any limitations?
+
+General, Filter. They are treated the same.
+
+* Do you support kOfxImageEffectInstancePropSequentialRender?
+
+No.
+
+* Do you support the OpenGL Render suite?
+
+No.
+
+* Do you render more than one frame at a time in the same process?
+
+Yes.
+
+## Further host-specific information
+
+Add information here about host-specific suites, any other idiosyncrasies etc
