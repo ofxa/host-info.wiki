@@ -4,6 +4,6 @@ For more info on OFX, see the standard at https://github.com/ofxa/openfx, and th
 There's a [template page](https://github.com/ofxa/host-info/wiki/Template-Host-Info-Page) for host vendors to use -- just copy it to your new page, and link to it from here.
 
 # Hosts:
-* [Baselight](github.com/ofxa/host-info/wiki/Baselight)
-* [Dummy Host 1](github.com/ofxa/host-info/wiki/dummy-host-1)
-* [Dummy Host 2](github.com/ofxa/host-info/wiki/dummy-host-2)
+* [Baselight](https://github.com/ofxa/host-info/wiki/Baselight)
+* [Dummy Host 1](https://github.com/ofxa/host-info/wiki/dummy-host-1)
+* [Dummy Host 2](https://github.com/ofxa/host-info/wiki/dummy-host-2)
