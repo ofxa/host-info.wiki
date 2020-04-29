@@ -16,7 +16,7 @@ RGBA only
 
 ## Do you support RoI/RoD?
 
-Yes
+Yes.
 
 ## Are you premult or non-premult or both?
 
@@ -28,7 +28,7 @@ Viewer is straight by default but can be set to premul with a hotkey.
 
 ## Do you return Opaque for frames that are actually opaque (alpha=1 everywhere)? 
 
-No
+No.
 
 ## Can your host access frames at other times? Are there restrictions?
 
@@ -64,7 +64,7 @@ Columnar.
 
 ## Do you support fields?
 
-No.
+Sort of. Fields are always represented as progressive frames at twice the frame rate. Plugins that deal directly with fields will not work properly.
 
 ## Are there separate slider limits vs. hard limits for params?
 
@@ -86,6 +86,6 @@ No.
 
 Yes.
 
-## Further host-specific information
+# Further host-specific information
 
 Add information here about host-specific suites, any other idiosyncrasies etc
