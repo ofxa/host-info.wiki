@@ -2,7 +2,8 @@
 
 * What version of the OFX standard do you support?
 
-1.4
+1.4, but with some limitations (see below)
+
 * What pixel types do you support?
 
 8, half float, and float
