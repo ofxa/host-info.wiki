@@ -1,42 +1,44 @@
 # Host Info for Silhouette from Boris FX
 
-* What version of the OFX standard do you support?
+## What version of the OFX standard do you support?
 
 1.4, but with some limitations (see below)
 
-* What pixel types do you support?
+## What pixel types do you support?
 
-8, half float, and float
+* 8 bit
+* half float
+* full float
 
-* RGB, RGBA, A-only?
+## RGB, RGBA, A-only?
 
 RGBA only
 
-* Do you support RoI/RoD?
+## Do you support RoI/RoD?
 
 Yes
 
-* Are you premult or non-premult or both?
+## Are you premult or non-premult or both?
 
 Both, but non-premult/straight is preferred.
 
-* Is your viewer premult? (I.e. can you see zero-alpha pixels when you load such a clip)
+## Is your viewer premult? (I.e. can you see zero-alpha pixels when you load such a clip)
 
 Viewer is straight by default but can be set to premul with a hotkey.
 
-* Do you return Opaque for frames that are actually opaque (alpha=1 everywhere)? 
+## Do you return Opaque for frames that are actually opaque (alpha=1 everywhere)? 
 
-Yes
+No
 
-* Can your host access frames at other times? Are there restrictions?
+## Can your host access frames at other times? Are there restrictions?
 
-Yes. None.
+Yes. No restrictions.
 
-* Can your host access param data at other times?
+## Can your host access param data at other times?
 
 Yes.
 
-* Do Point2D params get on-screen manipulators?
+## Do Point2D params get on-screen manipulators?
 
 No.
 
@@ -48,31 +50,31 @@ com.silhouettefx.silhouette
 
 Yes.
 
-* Can plug-ins set param values?
+## Can plug-ins set param values?
 
 Yes.
 
-* Can plug-ins get length of input & output clips?
+## Can plug-ins get length of input & output clips?
 
 Yes.
 
-* Is param layout columnar or grid?
+## Is param layout columnar or grid?
 
 Columnar.
 
-* Do you support fields?
+## Do you support fields?
 
 No.
 
-* Are there separate slider limits vs. hard limits for params?
+## Are there separate slider limits vs. hard limits for params?
 
 Yes.
 
-* What contexts do you support? Any limitations?
+## What contexts do you support? Any limitations?
 
-General, Filter, Generator. Filter and General are treated the same?
+General, Filter, Generator. Filter and General are treated the same.
 
-* Do you support kOfxImageEffectInstancePropSequentialRender?
+## Do you support kOfxImageEffectInstancePropSequentialRender?
 
 No.
 
