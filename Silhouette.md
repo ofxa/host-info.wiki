@@ -72,7 +72,11 @@ Yes.
 
 ## What contexts do you support? Any limitations?
 
-General, Filter, Generator. Filter and General are treated the same.
+* Generator
+* Filter
+* General
+
+All contexts are handled the same.
 
 ## Do you support kOfxImageEffectInstancePropSequentialRender?
 
