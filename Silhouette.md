@@ -92,6 +92,14 @@ Yes.
 
 # Further host-specific information
 
+## Colorspace
+
+In float sessions, Silhouette is almost always linear, except there is an option to work in log with Cineon/DPX images but that is probably never used anymore. In 8 bit sessions, it performs no colorspace conversion on load, so works in whatever colorspace the sources are (usually something like rec709).
+
+## Images
+
+Silhouette's images are top-down in memory. When fetching an OfxImage, it'll give you the pointer to the last scanline and negative rowbytes.
+
 ## Extensions
 
 Silhouette supports several extensions to OFX, part of the spec and otherwise.
@@ -131,10 +139,4 @@ Silhouette supports several extensions to OFX, part of the spec and otherwise.
 
 * OfxSilhouetteSuiteV1
 
-## Colorspace
 
-In float sessions, Silhouette is almost always linear, except there is an option to work in log with Cineon/DPX images but that is probably never used anymore. In 8 bit sessions, it performs no colorspace conversion on load, so works in whatever colorspace the sources are (usually something like rec709).
-
-## Images
-
-Silhouette's images are top-down in memory. When fetching an OfxImage, it'll give you the pointer to the last scanline and negative rowbytes.
