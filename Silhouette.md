@@ -98,13 +98,37 @@ Silhouette supports several extensions to OFX, part of the spec and otherwise.
 
 * kOfxImageClipPropDisplayTimeOffset
 * OfxSetHost
-* kOfxParamTypeMatrix4D
-* kOfxParamDoubleTypeDuration
 * kBorisFxOCIOConfig
 * kBorisFxOCIOColourspace
 * kBorisFxOCIODisplay
 * kBorisFxOCIODisplayView
 * kBorisFxOCIODisplayColourspace
+
+### Custom parameters
+* kOfxParamTypeMatrix4D
+* kOfxParamDoubleTypeDuration
+
+### Double Property hints
+* kOfxParamPropDoubleHintRed
+* kOfxParamPropDoubleHintGreen
+* kOfxParamPropDoubleHintBlue
+* kOfxParamPropDoubleHintAlpha
+* kOfxParamPropDoubleHintLuminance
+* kOfxParamPropDoubleHintHue
+* kOfxParamPropDoubleHintTemperature
+* kOfxParamPropDoubleHintCyanMagenta
+* kOfxParamPropDoubleHintGanged
+* kOfxParamPropDoubleHintPixels
+* kOfxParamPropDoubleHintNoSlider
+
+### Custom Image/Clip Properties
+* kOfxImageClipPropChannelMask
+* kOfxImagePropChannelMask
+* kOfxImageClipPropIsOutput
+* kOfxImageEffectPropOutputClip
+
+### Silhouette Suite
+
 * OfxSilhouetteSuiteV1
 
 ## Colorspace
